@@ -52,12 +52,3 @@ Bitcoin ka block reward har 210,000 block ke baad aadha ho jata hai, taqreeban h
 
 ## Bitcoin vs Ethereum
 Bitcoin digital paisa hai, qeemat sambhalne aur payment ke liye bana hai, aur Proof of Work se chalta hai. Ethereum ek world computer hai jis par smart contracts yani blockchain par rehne wale program chalte hain, aur ye Proof of Stake se chalta hai.
-
-## Abhi Parhna Baaki Hai
-- Difficulty Adjustment
-- Seed Phrase
-- Layer 2
-
----
-
-*Ye meri Blockchain & Smart Contract Development ki parhai ka pehla topic hai. Jaise jaise aage parhta jaunga, notes badhata jaunga.*
